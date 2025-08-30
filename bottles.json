@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacity": 32,
+    "material": "Stainless Steel",
+    "price": 42.99,
+    "color": "Ocean Blue",
+    "weight": 0.48,
+    "lifespan": "5-7 years",
+    "imageUrl": "https://example.com/images/hydro-flask-blue.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "CamelBak",
+    "capacity": 24,
+    "material": "Plastic",
+    "price": 19.99,
+    "color": "Black",
+    "weight": 0.22,
+    "lifespan": "2-3 years",
+    "imageUrl": "https://example.com/images/camelbak-black.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene",
+    "capacity": 32,
+    "material": "Tritan Plastic",
+    "price": 12.5,
+    "color": "Clear",
+    "weight": 0.15,
+    "lifespan": "3-5 years",
+    "imageUrl": "https://example.com/images/nalgene-clear.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Yeti",
+    "capacity": 36,
+    "material": "Stainless Steel",
+    "price": 49.95,
+    "color": "Seafoam Green",
+    "weight": 0.62,
+    "lifespan": "10+ years",
+    "imageUrl": "https://example.com/images/yeti-green.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Contigo",
+    "capacity": 20,
+    "material": "Glass",
+    "price": 24.99,
+    "color": "Amber",
+    "weight": 0.55,
+    "lifespan": "3-4 years",
+    "imageUrl": "https://example.com/images/contigo-amber.jpg"
+  }
+]
